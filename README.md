@@ -355,11 +355,11 @@ An early project I built as my final-year BCA minor project. The codebase includ
 
 <p align="center">
   <img
-    src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=OmSardar&theme=github_dark&v=b3f499b6c2bc2f08"
+    src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=OmSardar&theme=github_dark&v=1d01ee6f76387be4"
     width="49%"
     alt="Repositories Per Language"
   /><img
-    src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=OmSardar&theme=github_dark&v=12d769bf351db8e2"
+    src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=OmSardar&theme=github_dark&v=a6cf807e1a7bf41d"
     width="49%"
     alt="Most Used Commit Languages"
   />
