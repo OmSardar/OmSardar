@@ -359,7 +359,7 @@ An early project I built as my final-year BCA minor project. The codebase includ
     width="49%"
     alt="Repositories Per Language"
   /><img
-    src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=OmSardar&theme=github_dark&v=a6cf807e1a7bf41d"
+    src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=OmSardar&theme=github_dark&v=001914bca943fc6f"
     width="49%"
     alt="Most Used Commit Languages"
   />
